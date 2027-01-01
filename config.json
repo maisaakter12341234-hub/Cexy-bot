@@ -12,7 +12,7 @@
   "antiInbox": false,
   "language": "en",
   "notesLanguage": "change to your language with ISO 639-1 code, available languages: vi (Vietnamese), en (English)",
-  "nickNameBot": "Ꭷвιтσ_|🧃🥢😽",
+  "nickNameBot": "—͞ɴᴀᴅᴜ x ʙᴏᴛ→🐬",
   "prefix": "|",
   "noPrefix": true,
   "noPrefixNotes": "When true, Bot Admins (role 2) and Developers (role 4) can run commands without the prefix",
@@ -21,15 +21,15 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "61596855354121",
-    "61597362490141"
+    "61597458226020",
+    "61597458226020"
   ],
   "premiumUsers": [
-    "61596855354121"
+    "61597458226020"
   ],
   "devUsers": [
-    "61596855354121",
-    "61597362490141"
+    "61597458226020",
+    "61597458226020"
   ],
   "notes_premiumUsers": "List of user IDs with premium access (role 3)",
   "notes_devUsers": "List of developer IDs with full access (role 4)",
