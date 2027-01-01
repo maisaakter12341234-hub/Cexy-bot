@@ -169,7 +169,7 @@ module.exports = {
       let card;
 
       try {
-        // আগে welcome text
+        // উপরে welcome text
         await api.sendMessage(
           `🌸 WELCOME TO THE FAMILY! 🌸
 
@@ -184,7 +184,7 @@ Enjoy your time with us and stay active. ✨
           threadID
         );
 
-        // তারপর welcome picture
+        // নিচে welcome picture
         card = await makeWelcomeCard(
           api,
           groupName,
